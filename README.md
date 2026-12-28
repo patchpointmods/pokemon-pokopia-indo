@@ -24,10 +24,6 @@
 Screenshot:
 
 <p align="center">
-<img src="https://patchpoint.web.id/assets/pokopia-shot-1.webp" width="49%" alt="Title screen — menu Pengaturan Bahasa Indonesia">
-<img src="https://patchpoint.web.id/assets/pokopia-shot-2.webp" width="49%" alt="Gameplay — Ngobrol, Tas, dan Fokus Bahasa Indonesia">
-</p>
-<p align="center">
 <img src="https://patchpoint.web.id/assets/pokopia-shot-3.webp" width="49%" alt="Pilihan dialog Squirtle — Bahasa Indonesia">
 <img src="https://patchpoint.web.id/assets/pokopia-shot-4.webp" width="49%" alt="Menu Kontrol Dasar — Bahasa Indonesia">
 </p>
