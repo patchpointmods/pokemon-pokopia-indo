@@ -75,7 +75,6 @@ Paket ini file mod saja, game tidak ikut dibagikan.
 - Pokédex, Habitat Dex, dan nama tempat tetap Inggris
 - Biar gampang nyari guide, wiki, dan video tutorial: nama di game sama persis dengan nama di guide, tinggal copy-paste ke pencarian
 - Deskripsi itemnya tetap Bahasa Indonesia, namanya saja yang Inggris
-- PRESS A BUTTON di title dan banner gambar (MISSION, Gate Open!, NEW CRAFT, banner minigame) masih Inggris, itu teks nempel gambar
 
 ## Download yang mana?
 
