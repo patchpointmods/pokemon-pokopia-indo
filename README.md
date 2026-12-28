@@ -25,9 +25,14 @@ Screenshot:
 
 <p align="center">
 <img src="https://patchpoint.web.id/assets/pokopia-shot-3.webp" width="49%" alt="Pilihan dialog Squirtle — Bahasa Indonesia">
-<img src="https://patchpoint.web.id/assets/pokopia-shot-4.webp" width="49%" alt="Menu Kontrol Dasar — Bahasa Indonesia">
+<img src="https://patchpoint.web.id/assets/pokopia-shot-6.webp" width="49%" alt="Dialog Bulbasaur — Bahasa Indonesia">
 </p>
 <p align="center">
+<img src="https://patchpoint.web.id/assets/pokopia-shot-7.webp" width="49%" alt="Challenge Harian — Bahasa Indonesia">
+<img src="https://patchpoint.web.id/assets/pokopia-shot-8.webp" width="49%" alt="Menu crafting — deskripsi item Bahasa Indonesia">
+</p>
+<p align="center">
+<img src="https://patchpoint.web.id/assets/pokopia-shot-4.webp" width="49%" alt="Menu Kontrol Dasar — Bahasa Indonesia">
 <img src="https://patchpoint.web.id/assets/pokopia-shot-5.webp" width="49%" alt="Tutorial Manjat bareng Ditto — Bahasa Indonesia">
 </p>
 
