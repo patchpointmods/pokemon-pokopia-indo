@@ -76,14 +76,6 @@ Paket ini file mod saja, game tidak ikut dibagikan.
 - Biar gampang nyari guide, wiki, dan video tutorial: nama di game sama persis dengan nama di guide, tinggal copy-paste ke pencarian
 - Deskripsi itemnya tetap Bahasa Indonesia, namanya saja yang Inggris
 
-## Download yang mana?
-
-Satu paket ini untuk Switch 1 homebrew port ounce2nx, tidak ada paket terpisah.
-Paket ini bukan buat Switch 2.
-
-**Konsol (Switch 1 ounce2nx):**
-
-- `Pokopia-Indo-Patchpoint-NS1-v3-full.zip`
 
 ## Cara download & pasang
 
