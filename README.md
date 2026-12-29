@@ -82,7 +82,7 @@ Paket ini file mod saja, game tidak ikut dibagikan.
 1. Backup save data yang sudah ada (jika ada) ke tempat aman dulu.
 2. Download `Pokopia-Indo-Patchpoint-NS1-v3-full.zip`, lalu extract zip-nya. Isinya `LD_C0_R.BIN`, `LI_C0_R.IDX`, dan `README.txt`.
 3. Buka folder `switch/ounce2nx/games/pokopia/base/romfs/` di SD card.
-4. Backup dulu file aslinya: rename `LD_C0_R.BIN` jadi `LD_C0_R_asli.BIN` dan `LI_C0_R.IDX` jadi `LI_C0_R_asli.IDX`. Screenshot foldernya buat bukti backup ada, baru lanjut.
+4. Backup dulu file aslinya: rename `LD_C0_R.BIN` jadi `LD_C0_R_asli.BIN` dan `LI_C0_R.IDX` jadi `LI_C0_R_asli.IDX`.
 5. Copy `LD_C0_R.BIN` + `LI_C0_R.IDX` dari hasil extract ke folder yang sama.
 6. Buka game-nya, bahasa game English.
 7. Balikin ke asli: hapus dua file mod, rename file `*_asli` balik ke nama semula.
